@@ -59,5 +59,21 @@ Newest session at the top.
   and Grok Build skill folders.
 - Set Unity Editor install folder to `E:\Unity\Editors`.
 - Signed in to Unity (`unity auth login`) and activated the free **Unity Personal** licence.
-- Started: install Unity **6000.7.1f1** + Android Build Support and create the URP 3D project
-  in `Game/` (offline, `--no-cloud`).
+- Installed Unity **6000.7.1f1** (6.7 LTS) + Android Build Support and created the URP 3D project
+  in `Game/` (offline, `--no-cloud`). Setup added Cinemachine, the Pipeline package (lets the
+  Unity CLI drive the Editor) and turned on Run In Background.
+- Problem found: the Android child modules were NOT installed with the first install.
+  Fixed by installing `android-sdk-ndk-tools` and `android-open-jdk-17.0.21.1+2` separately
+  (also brought Android SDK Platforms 37 and Command Line Tools 21).
+- Committed the untouched project as a restore point (`acec0ee`).
+- First open stopped at the "Unity Editor Software Terms" dialog; the user accepted it in the Editor.
+- Added `Game/Assets/Scripts/Editor/AutoSave.cs` (saves named scenes every 5 min and before Play;
+  toggle under Tools > Auto Save).
+- Problem found: Unity 6.7 warned UAL0010/UAL0013 on AutoSave (new rule: classes with static
+  fields need `AutoStaticsCleanup` or `NoAutoStaticsCleanup`). Fixed with `[NoAutoStaticsCleanup]`.
+  **Remember this rule for all future scripts with static fields.**
+- Final check: console 0 errors, 0 warnings; AutoSave confirmed loaded.
+
+### Stopped at
+
+Stage 1 complete. Next: quick Android test build on the phone, then Stage 2.

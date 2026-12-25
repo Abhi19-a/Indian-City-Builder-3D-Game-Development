@@ -37,8 +37,8 @@ and coastal Karnataka.
 
 | Tool | Purpose | Status |
 |---|---|---|
-| Unity 6 LTS (URP) | Game engine | Not installed yet (see `NEXT_STEPS.md`) |
-| Unity CLI | Installs and controls Unity from the command line | Not installed yet |
+| Unity 6000.7.1f1 (6.7 LTS, URP) | Game engine | Installed in `E:\Unity\Editors` with Android support |
+| Unity CLI 1.4.0 | Installs and controls Unity from the command line | Installed |
 | Blender | 3D modelling | Not installed yet (needed from Stage 4) |
 | Git 2.51 + Git LFS 3.7 | Version control and large-file storage | Installed |
 | GitHub | Online backup | Connected |

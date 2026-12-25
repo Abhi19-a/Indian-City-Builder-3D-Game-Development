@@ -2,42 +2,32 @@
 
 **Do these in order. Claude does the work; the user only does the steps marked (YOU).**
 
-## Step 1 - Unity account (YOU)
+## Step 1 - Quick Android test build (recommended before Stage 2)
 
-If you don't already have one, create a free Unity account at https://id.unity.com
-(you can sign up with Google). Tell Claude when it's ready.
+Goal: prove that a build from this project installs and runs on the Redmi Note 13 Pro+
+*before* we build lots of game. Catching phone problems early is much easier.
 
-## Step 2 - Install the Unity CLI (Claude)
+1. (Claude) Set the game name "Indian City Builder" and Android package id in Player Settings.
+2. (Claude) Set Android options: ARM64, IL2CPP, minimum Android version, URP mobile quality.
+3. (YOU) On the phone, turn on **Developer options** and **USB debugging**, connect it by USB
+   cable and tap "Allow" on the phone. Claude will give exact steps when we get here.
+4. (Claude) Build an APK of the sample scene, install it on the phone, and check it runs.
+5. (Claude) Also make a Windows build and run it on the laptop.
 
-Official installer from unity.com:
+## Step 2 - Stage 2: terrain and Indian environment
+
+- City-builder camera: pan, zoom, rotate (mouse on PC, touch on phone).
+- Ground/terrain, sky and sun lighting.
+- First low-poly Indian trees (coconut, banyan, neem) - placeholders first.
+- FPS counter and a Low/Medium/High graphics setting.
+- Confirm art style with the user (proposed: stylised low-poly, see DECISIONS.md D7).
+
+## How to open the project in Unity yourself
+
+Run in a terminal:
 
 ```
-irm https://unity.com/install.ps1 | iex
+unity open E:\Projects\IndianCityBuilder\Game
 ```
 
-Then check it with `unity --version`.
-
-## Step 3 - Sign in and activate the free licence (YOU approve, Claude runs)
-
-- `unity auth login` opens a browser window: sign in with your Unity account.
-- Activate the free **Unity Personal** licence. This accepts the Unity Editor terms and the
-  Unity Personal licence: https://unity.com/legal/editor-terms-of-service/software
-
-## Step 4 - Install the Unity Editor on drive E: (Claude)
-
-- Set the Editor install folder to `E:\Unity\Editors` (keeps drive C: free).
-- Install the latest Unity 6 LTS with **Android Build Support** (includes OpenJDK, Android SDK & NDK).
-  Windows building is included by default.
-- Download is several GB, so it may take 30-60 minutes.
-
-## Step 5 - Create the Unity project (Claude)
-
-- URP 3D template, created in `E:\Projects\IndianCityBuilder\Game`.
-- Add an editor auto-save script (saves open scenes every few minutes and before Play mode).
-- Open in Unity, confirm zero console errors.
-- Commit and push to GitHub.
-
-## After Stage 1
-
-Stage 2: basic terrain, camera controls (pan / zoom / rotate, touch + mouse), and a first
-Indian-looking environment (ground, trees, sky, lighting).
+(This starts Unity 6.7 with this project. Or just ask Claude to open it.)

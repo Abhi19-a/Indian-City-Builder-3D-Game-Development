@@ -1,11 +1,15 @@
 # TODO
 
-## Stage 1 - Setup (current)
-- [ ] Install Unity CLI
-- [ ] Unity sign-in + free Personal licence
-- [ ] Install Unity 6 LTS Editor on E: with Android Build Support
-- [ ] Create URP 3D project in `Game/`
-- [ ] Editor auto-save script
+## Stage 1 - Setup (done)
+- [x] Unity CLI, sign-in, Personal licence
+- [x] Unity 6000.7.1f1 on E: with Android (SDK, NDK, OpenJDK)
+- [x] URP 3D project in `Game/`
+- [x] Editor auto-save script
+
+## Before Stage 2
+- [ ] Set product name "Indian City Builder", company name, Android package id
+- [ ] Android test build on Redmi Note 13 Pro+ (needs USB debugging on the phone)
+- [ ] Windows test build
 - [ ] Set up VS Code / Windsurf for Unity C# (Unity extension) when we start coding
 
 ## Stage 2 - Terrain and environment

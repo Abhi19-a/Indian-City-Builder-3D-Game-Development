@@ -20,3 +20,9 @@
 - For Unity work, use the `unity:using-unity` skill index (e.g. `unity-cli`, `new-unity-project`,
   `craft-game-floors`, `initialize-ai-navigation`, `ui`) instead of answering from memory.
 - Report any tool or skill installation honestly: exact name, purpose, source.
+- Unity 6.7 rule: any class with static fields/auto-properties/events needs
+  `[Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]` (or `AutoStaticsCleanup` + `partial`),
+  otherwise warnings UAL0010/UAL0013 appear. Keep the console at 0 errors / 0 warnings.
+- Unity CLI: `C:\Users\ABHISHEK\AppData\Local\Unity\bin\unity.exe`. Pass
+  `--project-path E:\Projects\IndianCityBuilder\Game` to every `unity command`. In PowerShell 5.1,
+  `--code` strings containing double quotes get mangled: run those through the Bash tool.
