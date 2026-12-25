@@ -26,3 +26,11 @@
 - Unity CLI: `C:\Users\ABHISHEK\AppData\Local\Unity\bin\unity.exe`. Pass
   `--project-path E:\Projects\IndianCityBuilder\Game` to every `unity command`. In PowerShell 5.1,
   `--code` strings containing double quotes get mangled: run those through the Bash tool.
+- Build profiles made with `unity build --create-profile` while the Editor is closed are EMPTY
+  (no platform settings). Fix: load the profile in a running Editor and re-save it
+  (`AssetDatabase.LoadAssetAtPath<BuildProfile>` + `SetDirty` + `SaveAssetIfDirty`).
+- `unity build` / `--create-profile` refuse while the Editor has the project open: close it with
+  `unity close <project> --if-saved` first.
+- Builds: Windows `unity build Game --target StandaloneWindows64 --output Builds\Windows\IndianCityBuilder.exe`;
+  Android `unity build Game --profile Android --android-export-type apk --output Builds\Android\IndianCityBuilder.apk`.
+  adb: `E:\Unity\Editors\6000.7.1f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\platform-tools\adb.exe`.
