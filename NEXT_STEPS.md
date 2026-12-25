@@ -2,7 +2,11 @@
 
 **Do these in order. Claude does the work; the user only does the steps marked (YOU).**
 
-## Step 1 - Try the prototype (YOU)
+**Session 1 ended 2026-12-25.** The user is happy with the Stage 2 prototype for now.
+Start the next session with Step 3 (roads). Steps 1-2 are optional (laptop FPS reading and
+camera tweaks can happen any time).
+
+## Step 1 - Try the prototype (YOU, optional)
 
 - **Laptop:** double-click `E:\Projects\IndianCityBuilder\Builds\Windows\IndianCityBuilder.exe`.
   Read the FPS in the top-left; press the top-right button to switch Low / Medium / High.

@@ -1,8 +1,8 @@
 # Project Status
 
 **Last updated:** 2026-12-25 (Session 1)
-**Current stage:** Stage 2 - Basic terrain and Indian environment (**foundation complete**, awaiting user feedback on feel)
-**Next:** User tries the controls on laptop + phone; then Stage 3 - roads
+**Current stage:** Stage 2 - Basic terrain and Indian environment (**foundation complete**; user said "for now it is good")
+**Next session:** Stage 3 - roads (see `NEXT_STEPS.md`). Session ended 2026-12-25 at the user's request.
 
 ## Stage overview
 
@@ -44,7 +44,7 @@
 - [x] City camera: mouse/keyboard + touch (drag, pinch, twist)
 - [x] `City.unity`: ground, warm sun, sky, haze, 220 placeholder trees (palm/neem/banyan)
 - [x] Tested: Editor 60 FPS (High) on Iris Xe; phone 30 FPS steady (Medium cap) on Vulkan
-- [ ] User feedback on camera feel and look
+- [x] User feedback: "for now it is good" (no changes requested)
 - [ ] Optional later: hills/river/water, rocks, more vegetation types, tree LODs
 
 ## Where we stopped

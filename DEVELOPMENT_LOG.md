@@ -28,7 +28,9 @@ Newest session at the top.
 
 ### Stopped at
 
-Stage 2 foundation done. Waiting for user feedback on controls and laptop FPS; then Stage 3 (roads).
+Stage 2 foundation done. User: "for now it is good, let's continue tomorrow".
+Session ended cleanly: all work committed and pushed, Unity Editor closed, nothing half-finished.
+Next session: Stage 3 (roads). Laptop FPS of the Windows build still unread (optional).
 
 ---
 
