@@ -6,11 +6,14 @@
 - [x] URP 3D project in `Game/`
 - [x] Editor auto-save script
 
-## Before Stage 2
-- [ ] Set product name "Indian City Builder", company name, Android package id
-- [ ] Android test build on Redmi Note 13 Pro+ (needs USB debugging on the phone)
-- [ ] Windows test build
+## Before Stage 2 (done)
+- [x] Product name "Indian City Builder", company "Abhi19a", id com.abhi19a.indiancitybuilder
+- [x] Android test build on Redmi Note 13 Pro+ - installs and runs, no errors
+- [x] Windows test build - runs, no errors
+
+## Later
 - [ ] Set up VS Code / Windsurf for Unity C# (Unity extension) when we start coding
+- [ ] Release signing keystore for Android (only needed before sharing builds widely; debug-signed APK is fine for friends' testing)
 
 ## Stage 2 - Terrain and environment
 - [ ] City camera: pan, zoom, rotate (mouse + touch)

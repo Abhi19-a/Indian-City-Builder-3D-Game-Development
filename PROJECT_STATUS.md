@@ -2,7 +2,8 @@
 
 **Last updated:** 2026-12-25 (Session 1)
 **Current stage:** Stage 1 - Environment inspection and project setup (**complete**)
-**Next:** Quick Android test build, then Stage 2 - Basic terrain and Indian environment
+**Test builds:** Windows and Android test builds made and verified on real hardware (2026-12-25)
+**Next:** Stage 2 - Basic terrain and Indian environment
 
 ## Stage overview
 
@@ -39,8 +40,17 @@
 
 ## Where we stopped
 
-Stage 1 is finished. The Unity project opens cleanly in Unity 6.7 LTS with zero errors.
-Nothing is half-finished. Next: an empty test build on the Redmi phone (see `NEXT_STEPS.md`).
+Stage 1 is finished, and the build pipeline is proven on both platforms:
+- Windows build (`Builds\Windows\IndianCityBuilder.exe`, 101 MB) runs on the laptop, D3D11 on Iris Xe, no errors.
+- Android APK (`Builds\Android\IndianCityBuilder.apk`, 31.9 MB) installed on the Redmi Note 13 Pro+
+  over USB and runs: no errors, no crashes.
+Nothing is half-finished. Next: Stage 2 (see `NEXT_STEPS.md`).
+
+## Test phone
+
+Redmi Note 13 Pro+ 5G (model 23090RA98I, "zircon"), Android 16 / HyperOS 3.0,
+MediaTek Dimensity 7200 Ultra (MT6886), Mali-G610 MC4 GPU, 1220x2712 screen, 120 Hz.
+USB debugging + "Install via USB" are on. Install pop-up has a countdown: wait, then tap Install.
 
 ## Project facts
 

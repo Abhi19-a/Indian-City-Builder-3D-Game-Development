@@ -4,6 +4,29 @@ Newest session at the top.
 
 ---
 
+## Session 1 (continued) - 2026-12-25: test builds on real hardware
+
+- Player settings: product "Indian City Builder", company "Abhi19a", version 0.1.0,
+  id `com.abhi19a.indiancitybuilder`, Android IL2CPP + ARM64, min API 26, landscape only.
+- Windows build: 101 MB, ran 15 s on the laptop, D3D11 on Intel Iris Xe, no errors in Player.log.
+- Android build profile created (`Assets/Settings/Build Profiles/Android.asset`).
+- **Problem:** first Android build failed - profile created with the Editor closed had no
+  platform settings ("no m_ExportAsGoogleAndroidProject entry"). **Fix:** loaded and re-saved
+  the profile in the running Editor. Rebuild succeeded: APK 31.9 MB.
+- **Problem:** install blocked by the phone, `INSTALL_FAILED_USER_RESTRICTED`. **Fix:** user
+  turned on "Install via USB" in Developer options and tapped Install after the countdown.
+- APK installed and launched on the Redmi Note 13 Pro+ (Android 16): running after 20 s,
+  no Unity errors, no crashes.
+- **Mistake:** one commit accidentally included `Game/.utmp/` (2.1 MB Android build temp files).
+  Added it to `.gitignore` and untracked it; the old copy stays in history (no force-push).
+- FPS not measured yet: release builds don't log it. FPS counter is the first Stage 2 task.
+
+### Stopped at
+
+Build pipeline proven on both platforms. Next: Stage 2 (art style confirmation, FPS counter, camera).
+
+---
+
 ## Session 1 - 2026-12-25
 
 **Goal:** Inspect the computer, set up the project folder, documentation and GitHub backup.

@@ -2,32 +2,24 @@
 
 **Do these in order. Claude does the work; the user only does the steps marked (YOU).**
 
-## Step 1 - Quick Android test build (recommended before Stage 2)
+## Stage 2 - Terrain and Indian environment
 
-Goal: prove that a build from this project installs and runs on the Redmi Note 13 Pro+
-*before* we build lots of game. Catching phone problems early is much easier.
+1. (YOU) Confirm the art style. Proposed: stylised low-poly (see DECISIONS.md D7).
+2. (Claude) FPS counter on screen + Low / Medium / High graphics setting (so every later
+   step can be measured on the laptop and phone).
+3. (Claude) City-builder camera: pan, zoom, rotate - mouse on PC, touch gestures on phone
+   (Cinemachine + Input System are already installed).
+4. (Claude) New main scene: ground/terrain, sky, warm Indian sunlight.
+5. (Claude) First low-poly Indian trees (coconut, banyan, neem) - simple placeholders first.
+6. (Claude) Test on laptop and phone, record FPS in DEVELOPMENT_LOG.md, commit and push.
 
-1. (Claude) Set the game name "Indian City Builder" and Android package id in Player Settings.
-2. (Claude) Set Android options: ARM64, IL2CPP, minimum Android version, URP mobile quality.
-3. (YOU) On the phone, turn on **Developer options** and **USB debugging**, connect it by USB
-   cable and tap "Allow" on the phone. Claude will give exact steps when we get here.
-4. (Claude) Build an APK of the sample scene, install it on the phone, and check it runs.
-5. (Claude) Also make a Windows build and run it on the laptop.
+## How to test on the phone (for reference)
 
-## Step 2 - Stage 2: terrain and Indian environment
-
-- City-builder camera: pan, zoom, rotate (mouse on PC, touch on phone).
-- Ground/terrain, sky and sun lighting.
-- First low-poly Indian trees (coconut, banyan, neem) - placeholders first.
-- FPS counter and a Low/Medium/High graphics setting.
-- Confirm art style with the user (proposed: stylised low-poly, see DECISIONS.md D7).
+- Phone connected by USB, unlocked, USB debugging + Install via USB on.
+- Claude builds the APK and installs it with adb; on the phone, wait for the countdown and tap **Install**.
 
 ## How to open the project in Unity yourself
-
-Run in a terminal:
 
 ```
 unity open E:\Projects\IndianCityBuilder\Game
 ```
-
-(This starts Unity 6.7 with this project. Or just ask Claude to open it.)
