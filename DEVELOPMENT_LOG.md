@@ -4,6 +4,34 @@ Newest session at the top.
 
 ---
 
+## Session 1 (continued) - 2026-12-25: Stage 2 foundation
+
+- User confirmed the colourful low-poly art style.
+- Imported TextMesh Pro essentials non-interactively (`TMP_PackageResourceImporter.ImportResources`).
+- New scripts: `CityCameraController`, `GraphicsQuality`, `FpsCounter`, `SafeAreaFitter`;
+  editor tools `LowPolyMeshBuilder`, `PrototypeSceneBuilder`.
+- **Problem:** `SafeArea` name clashed with Unity 6.7's own `UnityEngine.UI.SafeArea` (CS0104).
+  **Fix:** renamed ours to `SafeAreaFitter`.
+- Generated `City.unity` (220 trees: 85 coconut palm, 83 neem, 52 banyan), now the only build scene.
+- **Problem:** TMP font meta was an old format (warning). **Fix:** re-saved importer (now version 4).
+- Play-mode test in Editor: frames advancing, HUD correct, quality button Medium -> High works,
+  60 FPS on High (Iris Xe), console 0 errors / 0 warnings; project URP assets unchanged.
+- Investigated "missing shadows": they work; were too small from the 120 m start view.
+  Start view changed to 85 m / 38 degrees.
+- Investigated black specks in Editor screenshots: present with shadows off and MSAA off,
+  absent with `capture game_view --source camera` -> artefact of screen capture of the
+  unfocused Editor, not the game. Confirmed: none on the phone.
+- **Phone (Redmi Note 13 Pro+):** 30 FPS steady (Medium cap, 33.3 ms), Vulkan, shadows OK,
+  no errors/crashes, HUD clear of the camera hole.
+- **Windows build:** ran 18 s, no errors in Player.log. FPS not read: the screenshot caught
+  the code editor because the game window opened behind it.
+
+### Stopped at
+
+Stage 2 foundation done. Waiting for user feedback on controls and laptop FPS; then Stage 3 (roads).
+
+---
+
 ## Session 1 (continued) - 2026-12-25: test builds on real hardware
 
 - Player settings: product "Indian City Builder", company "Abhi19a", version 0.1.0,

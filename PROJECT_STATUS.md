@@ -1,16 +1,15 @@
 # Project Status
 
 **Last updated:** 2026-12-25 (Session 1)
-**Current stage:** Stage 1 - Environment inspection and project setup (**complete**)
-**Test builds:** Windows and Android test builds made and verified on real hardware (2026-12-25)
-**Next:** Stage 2 - Basic terrain and Indian environment
+**Current stage:** Stage 2 - Basic terrain and Indian environment (**foundation complete**, awaiting user feedback on feel)
+**Next:** User tries the controls on laptop + phone; then Stage 3 - roads
 
 ## Stage overview
 
 | # | Stage | Status |
 |---|---|---|
 | 1 | Environment inspection and project setup | **Complete** |
-| 2 | Basic terrain and Indian environment | Not started |
+| 2 | Basic terrain and Indian environment | Foundation done (camera, HUD, quality, ground, trees) |
 | 3 | Straight and curved road construction | Not started |
 | 4 | Buildings and placement system | Not started |
 | 5 | Vehicles and basic traffic | Not started |
@@ -38,9 +37,24 @@
 - [x] Open project: 0 console errors, 0 warnings
 - [x] Commit and push
 
+## Stage 2 checklist
+
+- [x] Art style confirmed: colourful low-poly (DECISIONS D7)
+- [x] FPS counter + Low/Medium/High graphics button (saved between sessions)
+- [x] City camera: mouse/keyboard + touch (drag, pinch, twist)
+- [x] `City.unity`: ground, warm sun, sky, haze, 220 placeholder trees (palm/neem/banyan)
+- [x] Tested: Editor 60 FPS (High) on Iris Xe; phone 30 FPS steady (Medium cap) on Vulkan
+- [ ] User feedback on camera feel and look
+- [ ] Optional later: hills/river/water, rocks, more vegetation types, tree LODs
+
 ## Where we stopped
 
-Stage 1 is finished, and the build pipeline is proven on both platforms:
+Stage 2 foundation is built and tested on the phone (30 FPS steady, Vulkan, no errors) and the
+Windows build runs with no errors. Waiting for the user to try the controls.
+Laptop FPS of the real Windows build not yet read (screenshot caught the wrong window) -
+the user can check the on-screen counter.
+
+### Earlier: Stage 1 build pipeline proven on both platforms:
 - Windows build (`Builds\Windows\IndianCityBuilder.exe`, 101 MB) runs on the laptop, D3D11 on Iris Xe, no errors.
 - Android APK (`Builds\Android\IndianCityBuilder.apk`, 31.9 MB) installed on the Redmi Note 13 Pro+
   over USB and runs: no errors, no crashes.

@@ -2,24 +2,33 @@
 
 **Do these in order. Claude does the work; the user only does the steps marked (YOU).**
 
-## Stage 2 - Terrain and Indian environment
+## Step 1 - Try the prototype (YOU)
 
-1. (YOU) Confirm the art style. Proposed: stylised low-poly (see DECISIONS.md D7).
-2. (Claude) FPS counter on screen + Low / Medium / High graphics setting (so every later
-   step can be measured on the laptop and phone).
-3. (Claude) City-builder camera: pan, zoom, rotate - mouse on PC, touch gestures on phone
-   (Cinemachine + Input System are already installed).
-4. (Claude) New main scene: ground/terrain, sky, warm Indian sunlight.
-5. (Claude) First low-poly Indian trees (coconut, banyan, neem) - simple placeholders first.
-6. (Claude) Test on laptop and phone, record FPS in DEVELOPMENT_LOG.md, commit and push.
+- **Laptop:** double-click `E:\Projects\IndianCityBuilder\Builds\Windows\IndianCityBuilder.exe`.
+  Read the FPS in the top-left; press the top-right button to switch Low / Medium / High.
+  Controls: W A S D move, left/middle drag move, right drag rotate/tilt, wheel or Z/X zoom, Q/E rotate.
+  Close with Alt+F4.
+- **Phone:** open "Indian City Builder". One finger drag = move, pinch = zoom, twist = rotate.
+- Tell Claude: the FPS on the laptop at each level, and anything that feels wrong
+  (too fast/slow, too zoomed, hard to control).
+
+## Step 2 - Adjust from feedback (Claude)
+
+Camera speeds/limits and look are set in `CityCameraController` and `PrototypeSceneBuilder`.
+Re-run `Tools > Indian City Builder > Rebuild Prototype Scene` after builder changes.
+
+## Step 3 - Stage 3: roads
+
+1. Build-tool framework: a bottom toolbar (Road, Bulldoze), left-drag used by the active tool
+   (turn off `CityCameraController.allowLeftDragPan` while a tool is active).
+2. Straight roads: click start, click end, preview, cost shown.
+3. Curved roads (Bezier curves) with a snapping grid.
+4. Intersections where roads meet.
+5. Road mesh generation (two-lane Indian road, low-poly, with simple markings).
+6. Test on laptop and phone, record FPS, commit and push.
 
 ## How to test on the phone (for reference)
 
 - Phone connected by USB, unlocked, USB debugging + Install via USB on.
 - Claude builds the APK and installs it with adb; on the phone, wait for the countdown and tap **Install**.
-
-## How to open the project in Unity yourself
-
-```
-unity open E:\Projects\IndianCityBuilder\Game
-```
+- Claude can screenshot the phone with adb to read the FPS counter.

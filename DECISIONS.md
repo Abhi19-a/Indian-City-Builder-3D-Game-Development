@@ -44,8 +44,30 @@ fall back to 6.3 LTS. Installed with the Unity CLI 1.4.0 into `E:\Unity\Editors`
 Android Build Support module (Windows building is built in).
 Project created with `--no-cloud`: no Unity Cloud link, no online services (offline game).
 
-### D7 - Art style (proposed): stylised low-poly - 2026-12-25
+### D7 - Art style: colourful stylised low-poly - 2026-12-25 (CONFIRMED by user)
 **Why:** Runs well on integrated graphics and phones, is quick to model in Blender as a
 beginner, and still looks clearly Indian through shapes and colours (auto-rickshaw yellow-green,
-bright painted buildings, temple shapes, coconut and banyan trees). To confirm with the user
-in Stage 2.
+bright painted buildings, temple shapes, coconut and banyan trees).
+Flat colours, flat shading, simple URP "Simple Lit" materials with GPU instancing.
+
+### D9 - Camera: own controller, not Cinemachine (for now) - 2026-12-25
+**Why:** A city-builder camera is a simple pivot + distance + angle. A small script
+(`CityCameraController`) is easier to understand and cheaper than Cinemachine rigs.
+Cinemachine stays installed in case we want cinematic shots later.
+Controls: WASD/arrows, left/middle drag pan, right drag rotate/tilt, wheel or Z/X zoom, Q/E rotate;
+touch: drag, pinch, twist. `allowLeftDragPan` will be switched off by build tools later.
+
+### D10 - Generated placeholder art + scene builder - 2026-12-25
+**Why:** Lets us test layout, camera and performance immediately without waiting for Blender
+models. `Tools > Indian City Builder > Rebuild Prototype Scene` regenerates
+`Assets/Art/Generated/*` and `Assets/Scenes/City.unity`. While the scene is still generated,
+change the builder script, not the scene by hand. Real Blender models will replace the prefabs.
+
+### D11 - UI: uGUI + TextMeshPro - 2026-12-25
+**Why:** Unity's own guidance for runtime/mobile game UI. Canvas scales with screen size
+(1920x1080 reference); `SafeAreaFitter` keeps UI clear of phone notches.
+
+### D12 - Graphics quality levels - 2026-12-25
+Low: 70% render scale, no shadows, 30 FPS cap. Medium (default): 85%, hard shadows to 80 m, 30 FPS.
+High: 100%, soft shadows to 150 m, 2x MSAA, 60 FPS cap. Applied to a runtime copy of the URP
+asset so the project's settings files never change while testing.

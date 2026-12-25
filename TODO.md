@@ -16,11 +16,14 @@
 - [ ] Release signing keystore for Android (only needed before sharing builds widely; debug-signed APK is fine for friends' testing)
 
 ## Stage 2 - Terrain and environment
-- [ ] City camera: pan, zoom, rotate (mouse + touch)
-- [ ] Ground/terrain, sky, sun lighting
-- [ ] Indian trees and vegetation (coconut, banyan, neem) - low-poly
-- [ ] Graphics quality settings (Low / Medium / High)
-- [ ] FPS counter for testing
+- [x] City camera: pan, zoom, rotate (mouse + touch)
+- [x] Ground, sky, sun lighting, haze
+- [x] Placeholder low-poly trees (coconut, banyan, neem)
+- [x] Graphics quality settings (Low / Medium / High)
+- [x] FPS counter
+- [ ] User feedback on camera feel
+- [ ] Later: hills, river/water, rocks, more plants, tree LODs, real Blender tree models
+- [ ] Known: TMP dynamic font atlas (`LiberationSans SDF.asset`) changes after Play mode - harmless
 
 ## Stage 3 - Roads
 - [ ] Straight roads
