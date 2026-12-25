@@ -37,6 +37,13 @@ Android ~30 FPS (Redmi Note 13 Pro+), Windows 30-60 FPS on Intel Iris Xe.
 Approach: low-poly models, small texture atlases, LOD, object pooling, GPU instancing,
 simple simulation, adjustable graphics quality, map split into chunks/tiles.
 
+### D8 - Exact Unity version: 6000.7.1f1 (Unity 6.7 LTS) - 2026-12-25
+**Why:** Newest LTS available (alternatives were 6000.3.31f1 / 6.3 LTS and 6000.0.87f1 / 6.0 LTS,
+which ends support soon). 6.7 has the longest support window. If a serious 6.7 bug blocks us,
+fall back to 6.3 LTS. Installed with the Unity CLI 1.4.0 into `E:\Unity\Editors` with the
+Android Build Support module (Windows building is built in).
+Project created with `--no-cloud`: no Unity Cloud link, no online services (offline game).
+
 ### D7 - Art style (proposed): stylised low-poly - 2026-12-25
 **Why:** Runs well on integrated graphics and phones, is quick to model in Blender as a
 beginner, and still looks clearly Indian through shapes and colours (auto-rickshaw yellow-green,

@@ -51,6 +51,13 @@ Newest session at the top.
 - Created `Tools/backup-now.bat` for one-click backup.
 - Initialised Git (branch `main`), connected to GitHub, made the first commit and pushed.
 
-### Stopped at
+### Unity setup (later in Session 1)
 
-Ready to install the Unity CLI and the Unity 6 LTS Editor. Nothing is half-finished.
+- Installed **Unity CLI 1.4.0** from the official installer `https://unity.com/install.ps1`
+  (checksum verified). Location: `C:\Users\ABHISHEK\AppData\Local\Unity\bin\unity.exe`.
+  The installer also copied its 37 Unity agent skills into Windsurf, Cursor, VS Code (Copilot)
+  and Grok Build skill folders.
+- Set Unity Editor install folder to `E:\Unity\Editors`.
+- Signed in to Unity (`unity auth login`) and activated the free **Unity Personal** licence.
+- Started: install Unity **6000.7.1f1** + Android Build Support and create the URP 3D project
+  in `Game/` (offline, `--no-cloud`).
