@@ -1,5 +1,0 @@
-E:/Projects/IndianCityBuilder/Game/.utmp/RelWithDebInfo/525g225h/arm64-v8a/CMakeFiles/edit_cache.dir
-E:/Projects/IndianCityBuilder/Game/.utmp/RelWithDebInfo/525g225h/arm64-v8a/CMakeFiles/rebuild_cache.dir
-E:/Projects/IndianCityBuilder/Game/.utmp/RelWithDebInfo/525g225h/arm64-v8a/GameActivity/CMakeFiles/game.dir
-E:/Projects/IndianCityBuilder/Game/.utmp/RelWithDebInfo/525g225h/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
-E:/Projects/IndianCityBuilder/Game/.utmp/RelWithDebInfo/525g225h/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
