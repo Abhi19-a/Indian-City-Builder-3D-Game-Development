@@ -34,8 +34,8 @@ namespace IndianCityBuilder.CameraControl
 
         [Header("Start view")]
         [SerializeField] private float startYaw = 30f;
-        [SerializeField] private float startPitch = 50f;
-        [SerializeField] private float startDistance = 120f;
+        [SerializeField] private float startPitch = 38f;
+        [SerializeField] private float startDistance = 85f;
 
         [Header("Speeds")]
         [Tooltip("Keyboard move speed, as a fraction of the zoom distance per second.")]
