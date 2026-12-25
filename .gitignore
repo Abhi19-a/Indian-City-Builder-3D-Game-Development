@@ -1,0 +1,80 @@
+# ============================================================
+# Indian City Builder - Git ignore rules
+# Files listed here are NEVER uploaded to GitHub.
+# The Unity project lives in the Game/ folder.
+# ============================================================
+
+# ---- Unity generated folders (rebuilt automatically by Unity) ----
+Game/[Ll]ibrary/
+Game/[Tt]emp/
+Game/[Oo]bj/
+Game/[Bb]uild/
+Game/[Bb]uilds/
+Game/[Ll]ogs/
+Game/[Uu]ser[Ss]ettings/
+Game/[Mm]emoryCaptures/
+Game/[Rr]ecordings/
+Game/[Aa]ssets/AssetStoreTools*
+
+# Unity auto-generated IDE / solution files
+Game/.vs/
+Game/.vscode/
+Game/.idea/
+Game/.gradle/
+Game/ExportedObj/
+Game/.consulo/
+Game/*.csproj
+Game/*.unityproj
+Game/*.sln
+Game/*.slnx
+Game/*.suo
+Game/*.tmp
+Game/*.user
+Game/*.userprefs
+Game/*.pidb
+Game/*.booproj
+Game/*.svd
+Game/*.pdb
+Game/*.mdb
+Game/*.opendb
+Game/*.VC.db
+Game/*.pidb.meta
+Game/*.pdb.meta
+Game/*.mdb.meta
+
+# Unity crash reports and burst debug output
+Game/sysinfo.txt
+Game/crashlytics-build.properties
+Game/*_BurstDebugInformation_DoNotShip/
+Game/*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# ---- Build outputs (games we build for testing) ----
+*.apk
+*.aab
+*.unitypackage
+Builds/
+
+# ---- Blender auto-backup files ----
+*.blend1
+*.blend2
+*.blend3
+
+# ---- Secrets: NEVER upload these ----
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+credentials.json
+secrets.json
+.claude/settings.local.json
+
+# ---- Operating system / editor junk ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
